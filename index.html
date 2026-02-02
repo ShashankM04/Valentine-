@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For Sushma ❤️</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffd6e8, #ffeaf4);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+ 
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      width: 320px;
+      position: relative;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+ 
+    h2 {
+      margin-bottom: 30px;
+    }
+ 
+    .buttons {
+      position: relative;
+      height: 100px;
+    }
+ 
+    button {
+      padding: 12px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+ 
+    #yesBtn {
+      background: #ff2f92;
+      color: white;
+    }
+ 
+    #noBtn {
+      position: absolute;
+      background: #ddd;
+      color: #333;
+    }
+ 
+    .hint {
+      margin-top: 20px;
+      font-size: 12px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+ 
+  <div class="card">
+    <h2>Sushma, will you be my Valentine? 💕</h2>
+ 
+    <div class="buttons">
+      <button id="yesBtn" onclick="goYes()">Yes 💖</button>
+      <button id="noBtn">No 😶</button>
+    </div>
+ 
+    <div class="hint">“No” seems a bit shy 😈</div>
+  </div>
+ 
+  <script>
+    const noBtn = document.getElementById("noBtn");
+ 
+    noBtn.addEventListener("mouseover", moveButton);
+    noBtn.addEventListener("click", moveButton);
+ 
+    function moveButton() {
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 80 - 40;
+ 
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+ 
+    function goYes() {
+      window.location.href = "cheers.html";
+    }
+  </script>
+ 
+</body>
+</html>
+ 
